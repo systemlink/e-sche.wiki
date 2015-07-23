@@ -1,5 +1,3 @@
-# json
-
 ### /api/events/:id
 
 ```
